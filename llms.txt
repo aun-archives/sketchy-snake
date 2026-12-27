@@ -1,0 +1,12 @@
+# Sketchy Snake
+
+> Hand-drawn HTML5 arcade snake game with solo, local hot-seat, and online WebSocket multiplayer, lo-fi audio, offline PWA, and Android support.
+
+Live game: https://aunysillyme.github.io/sketchy-snake/
+
+## Overview
+
+- [README](https://github.com/aunysillyme/sketchy-snake/blob/main/README.md): Play links, art spec, food menu, procedural lo-fi audio, controls, and common questions.
+- [itch.io release](https://aunysillyme.itch.io/sketchy-snake): Web playable release on itch.io.
+- [Sketchy Snake VR](https://github.com/aunysillyme/sketchy-snake-vr): 3D WebXR spatial edition built with Three.js.
+- [License](https://github.com/aunysillyme/sketchy-snake/blob/main/LICENSE): MIT license.
