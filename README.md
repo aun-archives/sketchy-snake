@@ -184,3 +184,21 @@ This project is licensed under the [MIT License](LICENSE) — free for personal,
   <em>“progress not perfection · duality is architecture 🧡”</em><br>
   <strong>Built with 🧡 by <a href="https://github.com/aunysillyme">Auny</a> (<a href="https://x.com/AunySillyMe">@AunySillyMe</a>)</strong>
 </p>
+
+## Common questions
+
+### How do I play Sketchy Snake in my browser or on mobile?
+
+Open [aunysillyme.github.io/sketchy-snake](https://aunysillyme.github.io/sketchy-snake/) or [aunysillyme.itch.io/sketchy-snake](https://aunysillyme.itch.io/sketchy-snake). You can play immediately with keyboard arrows/WASD on desktop or touch swipes on mobile, and install it as an offline PWA.
+
+### Does Sketchy Snake support multiplayer?
+
+Yes. It includes solo mode, local two-player hot-seat mode on one device, and online multiplayer over WebSockets.
+
+### Is there a 3D or VR version of Sketchy Snake?
+
+Yes. [Sketchy Snake VR](https://github.com/aunysillyme/sketchy-snake-vr) is a 3D WebXR spatial edition built with Three.js for Meta Quest, Apple Vision Pro, and web browsers.
+
+### What technologies power Sketchy Snake?
+
+It is built with HTML5 Canvas, vanilla JavaScript, Web Audio API for its procedural lo-fi synth, PWA service workers for offline play, WebSockets for online multiplayer, and Capacitor for Android builds.
